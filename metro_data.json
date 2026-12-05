@@ -1,0 +1,586 @@
+{
+  "lines": {
+    "purple": {
+      "id": "purple",
+      "name": "Purple Line (PCMC – Swargate)",
+      "name_mr": "जांभळी मार्गिका (पीसीएमसी – स्वारगेट)",
+      "name_hi": "पर्पल लाइन (पीसीएमसी – स्वारगेट)",
+      "color": "#7B2CBF",
+      "terminals": ["pcmc", "swargate"]
+    },
+    "aqua": {
+      "id": "aqua",
+      "name": "Aqua Line (Vanaz – Ramwadi)",
+      "name_mr": "निळी मार्गिका (वनाझ – रामवाडी)",
+      "name_hi": "एक्वा लाइन (वनाज़ – रामवाड़ी)",
+      "color": "#0096C7",
+      "terminals": ["vanaz", "ramwadi"]
+    },
+    "pink": {
+      "id": "pink",
+      "name": "Pink Line (Civil Court – Hinjewadi / Maan)",
+      "name_mr": "गुलाबी मार्गिका (सिव्हिल कोर्ट – हिंजवडी / माण)",
+      "name_hi": "पिंक लाइन (सिविल कोर्ट – हिंजवडी / माण)",
+      "color": "#E6399B",
+      "terminals": ["civil_court", "maan"]
+    }
+  },
+  "stations": {
+    "civil_court": {
+      "id": "civil_court",
+      "name": "Civil Court (District Court)",
+      "name_mr": "सिव्हिल कोर्ट (जिल्हा न्यायालय)",
+      "name_hi": "सिविल कोर्ट (जिला न्यायालय)",
+      "lines": ["purple", "aqua", "pink"],
+      "is_interchange": true,
+      "level": "Multi-level Interchange Hub: Underground (Purple & Pink Line platforms), Concourse (shared ticket/security & interchange), Elevated (Aqua Line platforms) connected via Lifts 1-3, Escalators, and Stairs",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "District Court / Shivajinagar Court Rd",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Kamgar Putala / PMPML Bus Stop",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 3",
+          "name": "Juna Bazaar / Dengle Bridge",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts 1-3 (Concourse to Underground & Elevated)",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Drinking water",
+        "First aid & Help desk"
+      ],
+      "landmarks": [
+        "Pune District Court",
+        "Kamgar Putala",
+        "Juna Bazaar",
+        "Dengle Bridge"
+      ]
+    },
+    "mandai": {
+      "id": "mandai",
+      "name": "Mandai",
+      "name_mr": "मंडई",
+      "name_hi": "मंडई",
+      "lines": ["purple"],
+      "is_interchange": false,
+      "level": "Underground",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Mahatma Phule Mandai / Shukrawar Peth",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Tulshibaug / Laxmi Road",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs"
+      ],
+      "landmarks": [
+        "Mahatma Phule Mandai",
+        "Tulshibaug",
+        "Shreemant Dagdusheth Halwai Ganpati Temple",
+        "Laxmi Road"
+      ]
+    },
+    "swargate": {
+      "id": "swargate",
+      "name": "Swargate",
+      "name_mr": "स्वारगेट",
+      "name_hi": "स्वारगेट",
+      "lines": ["purple"],
+      "is_interchange": false,
+      "level": "Underground",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Swargate MSRTC & PMPML Bus Stand",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Jedhe Chowk / Tilak Road",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Multimodal Bus Hub connectivity"
+      ],
+      "landmarks": [
+        "Swargate Bus Stand (MSRTC/PMPML)",
+        "Jedhe Chowk",
+        "Sarasbaug",
+        "Nehru Stadium"
+      ]
+    },
+    "shivajinagar": {
+      "id": "shivajinagar",
+      "name": "Shivajinagar",
+      "name_mr": "शिवाजीनगर",
+      "name_hi": "शिवाजीनगर",
+      "lines": ["purple", "pink"],
+      "is_interchange": true,
+      "level": "Underground (Purple Line) & Elevated (Pink Line)",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Shivajinagar Railway Station",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "PMPML Bus Stand / Wakdewadi Rd",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Railway station footbridge access"
+      ],
+      "landmarks": [
+        "Shivajinagar Railway Station",
+        "COEP Technological University",
+        "Shivajinagar Bus Stand"
+      ]
+    },
+    "pcmc": {
+      "id": "pcmc",
+      "name": "PCMC",
+      "name_mr": "पीसीएमसी (पिंपरी-चिंचवड महानगरपालिका)",
+      "name_hi": "पीसीएमसी (पिंपरी-चिंचवड नगर निगम)",
+      "lines": ["purple"],
+      "is_interchange": false,
+      "level": "Elevated",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "PCMC Bhavan / Old Mumbai-Pune Highway",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Pimpri Chowk / Finolex Chowk",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Parking"
+      ],
+      "landmarks": [
+        "PCMC Bhavan",
+        "Pimpri Central Mall",
+        "Auto Cluster"
+      ]
+    },
+    "vanaz": {
+      "id": "vanaz",
+      "name": "Vanaz",
+      "name_mr": "वनाझ",
+      "name_hi": "वनाज़",
+      "lines": ["aqua"],
+      "is_interchange": false,
+      "level": "Elevated",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Paud Road / Kothrud",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Vanaz Corner / Chandni Chowk side",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Feeder bus bay"
+      ],
+      "landmarks": [
+        "Vanaz Corner",
+        "Kothrud",
+        "Paud Road",
+        "MIT World Peace University"
+      ]
+    },
+    "ramwadi": {
+      "id": "ramwadi",
+      "name": "Ramwadi",
+      "name_mr": "रामवाडी",
+      "name_hi": "रामवाड़ी",
+      "lines": ["aqua"],
+      "is_interchange": false,
+      "level": "Elevated",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Nagar Road / Viman Nagar",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Wadgaon Sheri / Ramwadi",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs",
+        "Airport feeder bus stop"
+      ],
+      "landmarks": [
+        "Viman Nagar",
+        "Phoenix Marketcity",
+        "Pune International Airport (via feeder bus)"
+      ]
+    },
+    "hinjewadi": {
+      "id": "hinjewadi",
+      "name": "Hinjewadi",
+      "name_mr": "हिंजवडी",
+      "name_hi": "हिंजवडी",
+      "lines": ["pink"],
+      "is_interchange": false,
+      "level": "Elevated",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Rajiv Gandhi Infotech Park Phase 1",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Wipro Circle / Phase 2 Rd",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs"
+      ],
+      "landmarks": [
+        "Rajiv Gandhi Infotech Park (Hinjewadi)",
+        "Wipro Circle",
+        "Infosys Circle"
+      ]
+    },
+    "maan": {
+      "id": "maan",
+      "name": "Maan",
+      "name_mr": "माण",
+      "name_hi": "माण",
+      "lines": ["pink"],
+      "is_interchange": false,
+      "level": "Elevated",
+      "gates": [
+        {
+          "gate": "Gate 1",
+          "name": "Maan Depot / Hinjewadi Phase 3",
+          "step_free": true
+        },
+        {
+          "gate": "Gate 2",
+          "name": "Maan Village Road",
+          "step_free": true
+        }
+      ],
+      "facilities": [
+        "Lifts",
+        "Escalators",
+        "Stairs",
+        "Tactile paving",
+        "Accessible toilets",
+        "Ticket counter & TVMs"
+      ],
+      "landmarks": [
+        "Maan Metro Depot",
+        "Hinjewadi Phase 3",
+        "Megapolis"
+      ]
+    }
+  },
+  "routes": {
+    "civil_court->mandai": {
+      "from": "civil_court",
+      "to": "mandai",
+      "board_line": "purple",
+      "direction_sign": "Towards Swargate",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Purple Line signs 'Towards Swargate'.",
+        "Take the escalator or stairs down to the Underground Purple Line platform.",
+        "Board the train towards Swargate and alight at Mandai (2 stops)."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Purple Line 'Towards Swargate'.",
+        "Take Lift 1 or Lift 2 down to the Underground Purple Line platform.",
+        "Board the train towards Swargate (level boarding) and alight at Mandai.",
+        "Use the station lift at Mandai to reach the concourse and street-level exit."
+      ]
+    },
+    "civil_court->swargate": {
+      "from": "civil_court",
+      "to": "swargate",
+      "board_line": "purple",
+      "direction_sign": "Towards Swargate",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Purple Line signs 'Towards Swargate'.",
+        "Take the escalator or stairs down to the Underground Purple Line platform.",
+        "Board the train towards Swargate and alight at the terminal station Swargate."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Purple Line 'Towards Swargate'.",
+        "Take Lift 1 or Lift 2 down to the Underground Purple Line platform.",
+        "Board the train towards Swargate and alight at Swargate.",
+        "Use the station lift at Swargate to reach the concourse and Gate 1/Gate 2."
+      ]
+    },
+    "civil_court->hinjewadi": {
+      "from": "civil_court",
+      "to": "hinjewadi",
+      "board_line": "pink",
+      "direction_sign": "Towards Maan",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Pink Line signs 'Towards Hinjewadi' / 'Towards Maan'.",
+        "Take the escalator or stairs to the Pink Line platform.",
+        "Board the train towards Maan and alight at Hinjewadi."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Pink Line 'Towards Maan'.",
+        "Take Lift 3 to the Pink Line platform.",
+        "Board the train towards Maan and alight at Hinjewadi.",
+        "Use the station lift at Hinjewadi to reach the concourse and exit."
+      ]
+    },
+    "civil_court->maan": {
+      "from": "civil_court",
+      "to": "maan",
+      "board_line": "pink",
+      "direction_sign": "Towards Maan",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Pink Line signs 'Towards Maan'.",
+        "Take the escalator or stairs to the Pink Line platform.",
+        "Board the train towards Maan and ride to the terminal station Maan."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Pink Line 'Towards Maan'.",
+        "Take Lift 3 to the Pink Line platform.",
+        "Board the train towards Maan and alight at Maan.",
+        "Use the station lift at Maan to reach the concourse and exit."
+      ]
+    },
+    "civil_court->ramwadi": {
+      "from": "civil_court",
+      "to": "ramwadi",
+      "board_line": "aqua",
+      "direction_sign": "Towards Ramwadi",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Aqua Line signs 'Towards Ramwadi'.",
+        "Take the escalator or stairs up to the Elevated Aqua Line platform.",
+        "Board the train towards Ramwadi and ride to Ramwadi."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Aqua Line 'Towards Ramwadi'.",
+        "Take Lift 1, Lift 2, or Lift 3 up to the Elevated Aqua Line platform.",
+        "Board the train towards Ramwadi and alight at Ramwadi.",
+        "Use the station lift at Ramwadi to reach the concourse and exit."
+      ]
+    },
+    "civil_court->vanaz": {
+      "from": "civil_court",
+      "to": "vanaz",
+      "board_line": "aqua",
+      "direction_sign": "Towards Vanaz",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Civil Court Concourse, follow Aqua Line signs 'Towards Vanaz'.",
+        "Take the escalator or stairs up to the Elevated Aqua Line platform.",
+        "Board the train towards Vanaz and ride to Vanaz."
+      ],
+      "step_free_steps": [
+        "At Civil Court Concourse, follow accessible signs for Aqua Line 'Towards Vanaz'.",
+        "Take Lift 1, Lift 2, or Lift 3 up to the Elevated Aqua Line platform.",
+        "Board the train towards Vanaz and alight at Vanaz.",
+        "Use the station lift at Vanaz to reach the concourse and exit."
+      ]
+    },
+    "hinjewadi->civil_court": {
+      "from": "hinjewadi",
+      "to": "civil_court",
+      "board_line": "pink",
+      "direction_sign": "Towards Civil Court",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Hinjewadi station, follow Pink Line signs 'Towards Civil Court'.",
+        "Take the escalator or stairs to the platform.",
+        "Board the train towards Civil Court and alight at Civil Court."
+      ],
+      "step_free_steps": [
+        "At Hinjewadi station, use the lift to reach the Pink Line platform 'Towards Civil Court'.",
+        "Board the train towards Civil Court and alight at Civil Court.",
+        "Use Lift 3 at Civil Court to reach the Concourse and street-level exit."
+      ]
+    },
+    "maan->civil_court": {
+      "from": "maan",
+      "to": "civil_court",
+      "board_line": "pink",
+      "direction_sign": "Towards Civil Court",
+      "interchange_required": false,
+      "standard_steps": [
+        "At Maan station, follow Pink Line signs 'Towards Civil Court'.",
+        "Take the escalator or stairs to the platform.",
+        "Board the train towards Civil Court and alight at Civil Court."
+      ],
+      "step_free_steps": [
+        "At Maan station, use the lift to reach the Pink Line platform 'Towards Civil Court'.",
+        "Board the train towards Civil Court and alight at Civil Court.",
+        "Use Lift 3 at Civil Court to reach the Concourse and street-level exit."
+      ]
+    },
+    "hinjewadi->mandai": {
+      "from": "hinjewadi",
+      "to": "mandai",
+      "board_line": "pink",
+      "direction_sign": "Towards Civil Court (then interchange to Purple Line Towards Swargate)",
+      "interchange_required": true,
+      "interchange_station": "civil_court",
+      "standard_steps": [
+        "At Hinjewadi station, board the Pink Line train 'Towards Civil Court'.",
+        "Alight at Civil Court and follow signs for 'Interchange to Purple Line' at the Concourse.",
+        "Take the escalator or stairs to the Underground Purple Line platform 'Towards Swargate'.",
+        "Board the Purple Line train towards Swargate and alight at Mandai."
+      ],
+      "step_free_steps": [
+        "At Hinjewadi station, use the lift to reach the Pink Line platform 'Towards Civil Court'.",
+        "Board the train and alight at Civil Court.",
+        "Take Lift 3 to the Civil Court Concourse, then follow accessible signs to Lift 1 or Lift 2 for the Underground Purple Line 'Towards Swargate'.",
+        "Board the Purple Line train towards Swargate and alight at Mandai.",
+        "Use the station lift at Mandai to reach the concourse and street-level exit."
+      ]
+    }
+  },
+  "sign_dictionary": {
+    "Towards Ramwadi": {
+      "line": "aqua",
+      "meaning": "Train heading eastbound on the Aqua Line toward Ramwadi (Viman Nagar / Airport side).",
+      "meaning_mr": "रामवाडी (विमान नगर / विमानतळ बाजू) कडे जाणारी निळी मार्गिका.",
+      "meaning_hi": "रामवाड़ी (विमान नगर / एयरपोर्ट की ओर) जाने वाली एक्वा लाइन।"
+    },
+    "Towards Swargate": {
+      "line": "purple",
+      "meaning": "Train heading southbound on the Purple Line toward Swargate (via Mandai).",
+      "meaning_mr": "स्वारगेट (मंडई मार्गे) कडे जाणारी जांभळी मार्गिका.",
+      "meaning_hi": "स्वारगेट (मंडई होते हुए) जाने वाली पर्पल लाइन।"
+    },
+    "Towards PCMC": {
+      "line": "purple",
+      "meaning": "Train heading northbound on the Purple Line toward PCMC (Pimpri-Chinchwad).",
+      "meaning_mr": "पीसीएमसी (पिंपरी-चिंचवड) कडे जाणारी जांभळी मार्गिका.",
+      "meaning_hi": "पीसीएमसी (पिंपरी-चिंचवड) की ओर जाने वाली पर्पल लाइन।"
+    },
+    "Towards Vanaz": {
+      "line": "aqua",
+      "meaning": "Train heading westbound on the Aqua Line toward Vanaz (Kothrud / Paud Road).",
+      "meaning_mr": "वनाझ (कोथरूड / पौड रोड) कडे जाणारी निळी मार्गिका.",
+      "meaning_hi": "वनाज़ (कोथरूड / पौड रोड) की ओर जाने वाली एक्वा लाइन।"
+    },
+    "Towards Hinjewadi": {
+      "line": "pink",
+      "meaning": "Train heading westbound on the Pink Line toward Hinjewadi IT Park and Maan.",
+      "meaning_mr": "हिंजवडी आयटी पार्क आणि माण कडे जाणारी गुलाबी मार्गिका.",
+      "meaning_hi": "हिंजवडी आईटी पार्क और माण की ओर जाने वाली पिंक लाइन।"
+    },
+    "Towards Maan": {
+      "line": "pink",
+      "meaning": "Train heading westbound on the Pink Line toward Maan terminal (via Hinjewadi).",
+      "meaning_mr": "माण टर्मिनल (हिंजवडी मार्गे) कडे जाणारी गुलाबी मार्गिका.",
+      "meaning_hi": "माण टर्मिनल (हिंजवडी होते हुए) की ओर जाने वाली पिंक लाइन।"
+    },
+    "Interchange to Aqua Line": {
+      "line": "aqua",
+      "meaning": "Follow this sign at Civil Court Concourse to reach the Elevated Aqua Line platforms (Vanaz / Ramwadi).",
+      "meaning_mr": "सिव्हिल कोर्ट कॉन्कोर्सवरून एलिव्हेटेड निळ्या मार्गिकेच्या प्लॅटफॉर्मवर (वनाझ / रामवाडी) जाण्यासाठी या चिन्हाचे अनुसरण करा.",
+      "meaning_hi": "सिविल कोर्ट कॉनकोर्स से एलिवेटेड एक्वा लाइन प्लेटफॉर्म (वनाज़ / रामवाड़ी) तक जाने के लिए इस संकेत का पालन करें।"
+    },
+    "Exit Gate 1": {
+      "line": "all",
+      "meaning": "Primary station exit (at Civil Court: District Court / Shivajinagar Court Rd).",
+      "meaning_mr": "मुख्य स्थानक बाहेर पडण्याचा मार्ग (सिव्हिल कोर्ट येथे: जिल्हा न्यायालय / शिवाजीनगर कोर्ट रोड).",
+      "meaning_hi": "मुख्य स्टेशन निकास द्वार (सिविल कोर्ट पर: जिला न्यायालय / शिवाजीनगर कोर्ट रोड)।"
+    },
+    "Exit Gate 2": {
+      "line": "all",
+      "meaning": "Secondary station exit (at Civil Court: Kamgar Putala / PMPML Bus Stop).",
+      "meaning_mr": "दुसरा बाहेर पडण्याचा मार्ग (सिव्हिल कोर्ट येथे: कामगार पुतळा / पीएमपीएमएल बस स्टॉप).",
+      "meaning_hi": "दूसरा निकास द्वार (सिविल कोर्ट पर: कामगार पुतला / पीएमपीएमएल बस स्टॉप)।"
+    },
+    "Women's Coach": {
+      "line": "all",
+      "meaning": "Reserved coach for women passengers, located at the front coach of every Pune Metro train.",
+      "meaning_mr": "महिला प्रवाशांसाठी राखीव डबा, प्रत्येक पुणे मेट्रो ट्रेनच्या पहिल्या डब्यात असतो.",
+      "meaning_hi": "महिला यात्रियों के लिए आरक्षित कोच, जो हर पुणे मेट्रो ट्रेन के सबसे आगे वाले कोच में होता है।"
+    }
+  },
+  "rules": {
+    "ticket_validity": "60–120 minutes depending on distance traveled (single-journey QR/card).",
+    "womens_coach_position": "Front coach of the train (first coach in the direction of travel).",
+    "baggage_limit": "25 kg maximum per passenger.",
+    "accessible_lift_priority": "Lifts are prioritized for senior citizens, persons with disabilities, pregnant women, and passengers with strollers or heavy luggage.",
+    "helpline": "1800-270-5501"
+  }
+}
